@@ -14,7 +14,7 @@ Re-run:  python3 scripts/fetch_images.py && python3 scripts/build_venues.py && p
 import html, json, math, pathlib, re, sys, time, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-UA = "LondonLadsDinnerMap/1.0 (https://github.com/r0norris/London-Restaurants)"
+UA = "GentlemensSupperClub/1.0 (https://github.com/r0norris/London-Restaurants)"
 MAX_M = 250
 THUMB_W = 960
 # Reviewed by hand: venue id -> Wikipedia article titles to try (still distance-checked), or None for "no image".

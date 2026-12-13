@@ -1,4 +1,4 @@
-# London Lads' Dinner Map
+# The Gentlemen's Supper Club
 
 An interactive map of 30 London chop houses and traditional fine-dining rooms, each paired with strong pubs and cocktail bars within about 10 minutes' walk. Tap any venue for its website, booking link, directions, group notes and what's nearby.
 

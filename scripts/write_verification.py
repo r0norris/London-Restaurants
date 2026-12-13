@@ -6,7 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 data = json.loads((ROOT / "data" / "venues.json").read_text())
 V = data["venues"]
 by = {v["id"]: v for v in V}
-CAT = {"chop": "Chop/steak", "fine_dining": "Fine dining", "pub": "Pub", "cocktail_bar": "Cocktail bar"}
+CAT = {"chop": "Chop/steak", "fine_dining": "Fine dining", "curry": "Curry house", "pub": "Pub", "cocktail_bar": "Cocktail bar"}
 
 def link(text, url):
     return f"[{text}]({url})" if url else "_none_"
@@ -51,9 +51,26 @@ for n, v in enumerate(R, 1):
              f"{s['group']} | {s['meat']} | **{s['total']}** | "
              f"{link('book', v['booking_url']) if v['booking_url'] else '⚠️ phone/email'} |")
 L += ["", f"Split: {sum(v['category']=='chop' for v in R)} chop/steak, {sum(v['category']=='fine_dining' for v in R)} fine dining.\n",
+      "## Curry mode (20)\n",
+      "Twenty curry houses for the map's curry mode (the chilli switch in the header), checked on "
+      f"**{next(v['verified_on'] for v in V if v['category'] == 'curry')}** against each official site, the "
+      "[Michelin Guide's best Indian restaurants in London](https://guide.michelin.com/gb/en/best-of/the-best-indian-restaurants-in-london) (updated 30 Nov 2026) "
+      "and the [British Indian Good Food Guide 2026](https://www.timeout.com/london/news/british-indian-good-food-guide-2026-35-restaurants-112126). "
+      "Same weights as above, but the fourth count is **tandoor & meat**. The taverns and bars were chosen for the chop houses, "
+      "so curry houses with none within range show no 'nearby' list.\n",
+      "| # | Curry house | Area | Food | Char. | Group | Tandoor | **Total** | Book |",
+      "|---|---|---|---|---|---|---|---|---|"]
+CR = sorted((v for v in V if v["category"] == "curry"), key=lambda v: -v["score"]["total"])
+for n, v in enumerate(CR, 1):
+    s = v["score"]
+    L.append(f"| {n} | {link(v['name'], v['website'])} | {v['area']} | {s['food']} | {s['character']} | {s['group']} | {s['meat']} | "
+             f"**{s['total']}** | {link('book', v['booking_url']) if v['booking_url'] else '⚠️ phone/widget'} |")
+L += ["", "Curry-mode exclusions: **Tandoor Chop House** (closed Jan 2026, per Time Out); **Gunpowder** (its web domain now serves an unrelated "
+      "casino site, so trading status can't be confirmed); **Lahore Kebab House** (official site returns an empty page and no 2026 evidence was found). "
+      "**Veeraswamy** is still trading and listed by Michelin, but its lease is being contested in court by the Crown Estate.\n",
       "## Trading status: every venue\n",
       "| Venue | Type | Status | Checked | Evidence | Nearby (m) |", "|---|---|---|---|---|---|"]
-for v in R + sorted((v for v in V if v["category"] in ("pub", "cocktail_bar")), key=lambda v: (v["category"], v["name"])):
+for v in R + CR + sorted((v for v in V if v["category"] in ("pub", "cocktail_bar")), key=lambda v: (v["category"], v["name"])):
     near = ", ".join(f"{by[k]['name']} {d}" for k, d in v.get("nearby_distances_m", {}).items())
     star = " ★" if v["highlight"] and v["category"] == "pub" else ""
     L.append(f"| {v['name']}{star} | {CAT[v['category']]} | {v['status']} | {v['verified_on']} | {link('source', v['evidence_url'])} | {near} |")

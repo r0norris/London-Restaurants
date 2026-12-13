@@ -1259,6 +1259,686 @@
       }
     },
     {
+      "id": "gymkhana",
+      "name": "Gymkhana",
+      "category": "curry",
+      "highlight": true,
+      "area": "Mayfair",
+      "address": "42 Albemarle Street, London W1S 4JH",
+      "lat": 51.5084811,
+      "lng": -0.1414863,
+      "website": "https://gymkhanalondon.com/",
+      "booking_url": "",
+      "price_band": "££££",
+      "group_notes": "Hard table to get: book weeks ahead via the website. Its site blocks scripted checks, so no booking link is stored.",
+      "why": "London's only two-Michelin-star Indian: a colonial members'-club room, tandoori masala lamb chops and kid goat methi keema.",
+      "nearby": [
+        "red-lion-st-james",
+        "the-audley",
+        "donovan-bar",
+        "rivoli-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/gymkhana",
+      "score": {
+        "food": 10,
+        "character": 9,
+        "group": 6,
+        "meat": 10,
+        "total": 8.95
+      },
+      "nearby_distances_m": {
+        "red-lion-st-james": 353,
+        "the-audley": 717,
+        "donovan-bar": 81,
+        "rivoli-bar": 143
+      }
+    },
+    {
+      "id": "brigadiers",
+      "name": "Brigadiers",
+      "category": "curry",
+      "highlight": true,
+      "area": "City",
+      "address": "1-5 Bloomberg Arcade, London EC4N 8AR",
+      "lat": 51.5126188,
+      "lng": -0.091782,
+      "website": "https://brigadierslondon.com/",
+      "booking_url": "https://www.sevenrooms.com/reservations/brigadiers",
+      "price_band": "£££",
+      "group_notes": "Built for groups: Kukri Room (10), Bidi Room (18), Pot Luck, Pool and Tap Rooms (25 each). Pre-order the 'Beast Feast' 48 hours ahead for 6+.",
+      "why": "Army-mess-style Indian barbecue with tandoors, charcoal grills, beer and live sport. The lads' curry house.",
+      "nearby": [
+        "jamaica-wine-house",
+        "lamb-tavern",
+        "nickel-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://brigadierslondon.com/",
+      "score": {
+        "food": 8,
+        "character": 9,
+        "group": 10,
+        "meat": 10,
+        "total": 8.95
+      },
+      "nearby_distances_m": {
+        "jamaica-wine-house": 434,
+        "lamb-tavern": 589,
+        "nickel-bar": 172
+      }
+    },
+    {
+      "id": "ambassadors-clubhouse",
+      "name": "Ambassadors Clubhouse",
+      "category": "curry",
+      "highlight": true,
+      "area": "Mayfair",
+      "address": "25 Heddon Street, London W1B 4BH",
+      "lat": 51.5111738,
+      "lng": -0.1398138,
+      "website": "https://ambassadorsclubhouse.com/",
+      "booking_url": "https://www.sevenrooms.com/explore/ambassadorsclubhouse/reservations/create/search/?venues=trishna%2Cambassadorsclubhouse",
+      "price_band": "££££",
+      "group_notes": "Private and group dining enquiries via ambassadorsclubhouse.com/london/private-dining/.",
+      "why": "JKS's Punjabi 'party mansion', and the newest Michelin star among London's Indian restaurants. Big flavours, big feasts.",
+      "nearby": [
+        "red-lion-st-james",
+        "french-house",
+        "donovan-bar",
+        "rivoli-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://guide.michelin.com/gb/en/best-of/the-best-indian-restaurants-in-london",
+      "score": {
+        "food": 9,
+        "character": 9,
+        "group": 8,
+        "meat": 9,
+        "total": 8.8
+      },
+      "nearby_distances_m": {
+        "red-lion-st-james": 394,
+        "french-house": 585,
+        "donovan-bar": 284,
+        "rivoli-bar": 456
+      }
+    },
+    {
+      "id": "amaya",
+      "name": "Amaya",
+      "category": "curry",
+      "highlight": true,
+      "area": "Belgravia",
+      "address": "Halkin Arcade, Belgravia, London SW1X 8JT",
+      "lat": 51.4992533,
+      "lng": -0.1573597,
+      "website": "https://www.amaya.biz/",
+      "booking_url": "https://www.amaya.biz/reservations/",
+      "price_band": "££££",
+      "group_notes": "Private room for 14 and a long table for 12. Online booking up to 8; £60 a head minimum at dinner. Bigger parties via the enquiry form.",
+      "why": "Michelin-starred open-kitchen grill: tandoor, tawa and sigri, and famous smoked chilli lamb chops.",
+      "nearby": [
+        "star-tavern",
+        "goring-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.amaya.biz/",
+      "score": {
+        "food": 9,
+        "character": 8,
+        "group": 8,
+        "meat": 10,
+        "total": 8.7
+      },
+      "nearby_distances_m": {
+        "star-tavern": 136,
+        "goring-bar": 838
+      }
+    },
+    {
+      "id": "cinnamon-club",
+      "name": "The Cinnamon Club",
+      "category": "curry",
+      "highlight": true,
+      "area": "Westminster",
+      "address": "The Old Westminster Library, 30-32 Great Smith Street, London SW1P 3BU",
+      "lat": 51.4975224,
+      "lng": -0.129607,
+      "website": "https://cinnamonclub.com/",
+      "booking_url": "https://www.opentable.co.uk/restref/client/?rid=21598&restref=215989",
+      "price_band": "£££",
+      "group_notes": "Private events team (cinnamonclub.com/private-events/). Enquiry form on the home page.",
+      "why": "Grand Indian dining in the old Westminster Library, a British Indian Good Food Guide 'London Icon' and a favourite of MPs.",
+      "nearby": [],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://cinnamonclub.com/",
+      "score": {
+        "food": 8,
+        "character": 10,
+        "group": 9,
+        "meat": 8,
+        "total": 8.7
+      },
+      "nearby_distances_m": {}
+    },
+    {
+      "id": "jamavar",
+      "name": "Jamavar",
+      "category": "curry",
+      "highlight": true,
+      "area": "Mayfair",
+      "address": "8 Mount Street, London W1K 3NF",
+      "lat": 51.5103532,
+      "lng": -0.1483991,
+      "website": "https://jamavarrestaurants.com/london/",
+      "booking_url": "https://www.opentable.co.uk/restref/client/?rid=110892&restref=110892&lang=en-GB",
+      "price_band": "££££",
+      "group_notes": "Game Room seats 38 and Sapphire Room 8.",
+      "why": "Michelin-starred Mayfair room modelled on Delhi's Viceroy's House. Adraki lamb chops from the tandoor.",
+      "nearby": [
+        "the-audley",
+        "connaught-bar",
+        "donovan-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://jamavarrestaurants.com/london/",
+      "score": {
+        "food": 9,
+        "character": 9,
+        "group": 8,
+        "meat": 8,
+        "total": 8.65
+      },
+      "nearby_distances_m": {
+        "the-audley": 243,
+        "connaught-bar": 127,
+        "donovan-bar": 453
+      }
+    },
+    {
+      "id": "veeraswamy",
+      "name": "Veeraswamy",
+      "category": "curry",
+      "highlight": true,
+      "area": "Regent Street",
+      "address": "Mezzanine Floor, Victory House, 99 Regent Street, London W1B 4RS",
+      "lat": 51.5098955,
+      "lng": -0.1379192,
+      "website": "https://www.veeraswamy.com/",
+      "booking_url": "https://www.veeraswamy.com/reservations/",
+      "price_band": "£££",
+      "group_notes": "Regency, Verandah and Paisley rooms. Online booking up to 8; £60 a head minimum at dinner. Its lease is being fought over in court, so check it's still there before booking.",
+      "why": "Britain's oldest Indian restaurant (1926) and Michelin-starred. Try the shahi patalia raan.",
+      "nearby": [
+        "red-lion-st-james",
+        "french-house",
+        "donovan-bar",
+        "rivoli-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://guide.michelin.com/gb/en/best-of/the-best-indian-restaurants-in-london",
+      "score": {
+        "food": 8,
+        "character": 10,
+        "group": 8,
+        "meat": 8,
+        "total": 8.5
+      },
+      "nearby_distances_m": {
+        "red-lion-st-james": 202,
+        "french-house": 532,
+        "donovan-bar": 307,
+        "rivoli-bar": 386
+      }
+    },
+    {
+      "id": "tayyabs",
+      "name": "Tayyabs",
+      "category": "curry",
+      "highlight": false,
+      "area": "Whitechapel",
+      "address": "83-89 Fieldgate Street, London E1 1JU",
+      "lat": 51.5172654,
+      "lng": -0.0634614,
+      "website": "https://tayyabs.co.uk/",
+      "booking_url": "https://booking.resdiary.com/widget/Standard/Tayyabs/13658",
+      "price_band": "£",
+      "group_notes": "Seats 600 across four buildings, so groups are easy. Book anyway at weekends. Bring your own beer.",
+      "why": "Punjabi canteen since 1972, famous for sizzling lamb chops. Loud, cheap and brilliant.",
+      "nearby": [
+        "pride-of-spitalfields"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://tayyabs.co.uk/",
+      "score": {
+        "food": 7,
+        "character": 9,
+        "group": 9,
+        "meat": 10,
+        "total": 8.35
+      },
+      "nearby_distances_m": {
+        "pride-of-spitalfields": 565
+      }
+    },
+    {
+      "id": "chutney-mary",
+      "name": "Chutney Mary",
+      "category": "curry",
+      "highlight": false,
+      "area": "St James's",
+      "address": "73 St James's Street, London SW1A 1PH",
+      "lat": 51.5056905,
+      "lng": -0.138682,
+      "website": "https://www.chutneymary.com/",
+      "booking_url": "https://www.chutneymary.com/reservations/",
+      "price_band": "££££",
+      "group_notes": "Two private dining rooms. Online booking up to 8; £60 a head minimum at dinner. Bigger parties via the enquiry form.",
+      "why": "Glamorous St James's dining room with the Pukka Bar for a pre-dinner drink. Scallops in Mangalorean sauce.",
+      "nearby": [
+        "red-lion-st-james",
+        "dukes-bar",
+        "rivoli-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.chutneymary.com/",
+      "score": {
+        "food": 8,
+        "character": 9,
+        "group": 8,
+        "meat": 8,
+        "total": 8.25
+      },
+      "nearby_distances_m": {
+        "red-lion-st-james": 335,
+        "dukes-bar": 57,
+        "rivoli-bar": 252
+      }
+    },
+    {
+      "id": "kanishka",
+      "name": "Kanishka",
+      "category": "curry",
+      "highlight": false,
+      "area": "Mayfair",
+      "address": "17-19 Maddox Street, London W1S 2QH",
+      "lat": 51.5131451,
+      "lng": -0.1417457,
+      "website": "https://kanishkarestaurant.co.uk/",
+      "booking_url": "https://www.sevenrooms.com/explore/kanishka/reservations/create/search/",
+      "price_band": "£££",
+      "group_notes": "Private dining rooms for 8 to 100 (events brochure on the site). Closed Sundays.",
+      "why": "Atul Kochhar's take on India's north-east and Anglo-Indian classics. The chicken tikka pie is the order.",
+      "nearby": [
+        "red-lion-st-james",
+        "dog-and-duck",
+        "donovan-bar",
+        "rivoli-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://kanishkarestaurant.co.uk/",
+      "score": {
+        "food": 8,
+        "character": 7,
+        "group": 9,
+        "meat": 8,
+        "total": 7.95
+      },
+      "nearby_distances_m": {
+        "red-lion-st-james": 650,
+        "dog-and-duck": 683,
+        "donovan-bar": 453,
+        "rivoli-bar": 662
+      }
+    },
+    {
+      "id": "oudh-1722",
+      "name": "Oudh 1722",
+      "category": "curry",
+      "highlight": false,
+      "area": "Borough",
+      "address": "66 Union Street, London SE1 1TD",
+      "lat": 51.5041334,
+      "lng": -0.0950403,
+      "website": "https://www.oudh1722.com/",
+      "booking_url": "https://www.sevenrooms.com/reservations/oudh1722",
+      "price_band": "£££",
+      "group_notes": "First-floor dining rooms and Bar 1722 upstairs. Ask about group menus.",
+      "why": "Aktar Islam's Awadhi kitchen: slow dum-cooked biryanis and Lucknowi kebabs.",
+      "nearby": [],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.oudh1722.com/",
+      "score": {
+        "food": 8,
+        "character": 8,
+        "group": 7,
+        "meat": 9,
+        "total": 7.95
+      },
+      "nearby_distances_m": {}
+    },
+    {
+      "id": "bombay-brasserie",
+      "name": "Bombay Brasserie",
+      "category": "curry",
+      "highlight": false,
+      "area": "South Kensington",
+      "address": "Courtfield Road, London SW7 4QH",
+      "lat": 51.4939392,
+      "lng": -0.1828772,
+      "website": "https://bombayb.co.uk/",
+      "booking_url": "",
+      "price_band": "£££",
+      "group_notes": "No online booking link found. Book by phone. Big conservatory, so groups are easy.",
+      "why": "Grand old-school Raj dining room, open since 1982, with the famous conservatory. In the British Indian Good Food Guide 2026.",
+      "nearby": [],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.timeout.com/london/news/british-indian-good-food-guide-2026-35-restaurants-112126",
+      "score": {
+        "food": 7,
+        "character": 9,
+        "group": 8,
+        "meat": 8,
+        "total": 7.85
+      },
+      "nearby_distances_m": {}
+    },
+    {
+      "id": "trishna",
+      "name": "Trishna",
+      "category": "curry",
+      "highlight": false,
+      "area": "Marylebone",
+      "address": "15-17 Blandford Street, London W1U 3DG",
+      "lat": 51.5183432,
+      "lng": -0.1530705,
+      "website": "https://www.trishnalondon.com/",
+      "booking_url": "https://www.sevenrooms.com/explore/trishna/reservations/create/search?venues=ambassadorsclubhouse%2Ctrishna",
+      "price_band": "£££",
+      "group_notes": "The Koliwada Room seats up to 12 privately.",
+      "why": "Michelin-starred coastal Indian cooking from the JKS family. Dorset brown crab and the aloo tokri chaat.",
+      "nearby": [],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.trishnalondon.com/",
+      "score": {
+        "food": 9,
+        "character": 7,
+        "group": 7,
+        "meat": 7,
+        "total": 7.8
+      },
+      "nearby_distances_m": {}
+    },
+    {
+      "id": "tamarind-mayfair",
+      "name": "Tamarind",
+      "category": "curry",
+      "highlight": false,
+      "area": "Mayfair",
+      "address": "20 Queen Street, London W1J 5PR",
+      "lat": 51.5070638,
+      "lng": -0.1472482,
+      "website": "https://www.tamarindrestaurant.com/",
+      "booking_url": "",
+      "price_band": "££££",
+      "group_notes": "Book through the on-page widget. Special menu for 8 or more, private dining up to 50.",
+      "why": "The first Indian restaurant in London to win a Michelin star, with the tandoor at the heart of the kitchen.",
+      "nearby": [
+        "the-audley",
+        "red-lion-st-james",
+        "connaught-bar",
+        "rivoli-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.tamarindrestaurant.com/",
+      "score": {
+        "food": 8,
+        "character": 7,
+        "group": 8,
+        "meat": 8,
+        "total": 7.75
+      },
+      "nearby_distances_m": {
+        "the-audley": 417,
+        "red-lion-st-james": 765,
+        "connaught-bar": 402,
+        "rivoli-bar": 403
+      }
+    },
+    {
+      "id": "dishoom-covent-garden",
+      "name": "Dishoom Covent Garden",
+      "category": "curry",
+      "highlight": false,
+      "area": "Covent Garden",
+      "address": "12 Upper St Martin's Lane, London WC2H 9FB",
+      "lat": 51.5124271,
+      "lng": -0.126856,
+      "website": "https://www.dishoom.com/covent-garden/",
+      "booking_url": "https://www.dishoom.com/reservations/",
+      "price_band": "££",
+      "group_notes": "Books up to 16 online, up to four months ahead. Larger parties via the group-feasts enquiry.",
+      "why": "The Bombay café everyone loves: house black daal, chai, and a bar that serves you while you queue.",
+      "nearby": [
+        "lamb-and-flag",
+        "the-salisbury",
+        "bar-termini-soho",
+        "three-sheets-soho"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.dishoom.com/covent-garden/",
+      "score": {
+        "food": 7,
+        "character": 8,
+        "group": 8,
+        "meat": 8,
+        "total": 7.6
+      },
+      "nearby_distances_m": {
+        "lamb-and-flag": 113,
+        "the-salisbury": 164,
+        "bar-termini-soho": 245,
+        "three-sheets-soho": 384
+      }
+    },
+    {
+      "id": "benares",
+      "name": "Benares",
+      "category": "curry",
+      "highlight": false,
+      "area": "Mayfair",
+      "address": "12a Berkeley Square, London W1J 6BS",
+      "lat": 51.5098766,
+      "lng": -0.1449672,
+      "website": "https://benaresrestaurant.com/",
+      "booking_url": "https://www.opentable.co.uk/restref/client/?restref=88120&lang=en-GB",
+      "price_band": "££££",
+      "group_notes": "Terms apply for groups of 9 or more. Private dining page on the site.",
+      "why": "Michelin-starred Berkeley Square dining room: British produce, Indian technique.",
+      "nearby": [
+        "the-audley",
+        "red-lion-st-james",
+        "donovan-bar",
+        "connaught-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://benaresrestaurant.com/",
+      "score": {
+        "food": 8,
+        "character": 7,
+        "group": 8,
+        "meat": 7,
+        "total": 7.6
+      },
+      "nearby_distances_m": {
+        "the-audley": 466,
+        "red-lion-st-james": 618,
+        "donovan-bar": 212,
+        "connaught-bar": 364
+      }
+    },
+    {
+      "id": "quilon",
+      "name": "Quilon",
+      "category": "curry",
+      "highlight": false,
+      "area": "Westminster",
+      "address": "41 Buckingham Gate, London SW1E 6AF",
+      "lat": 51.4987428,
+      "lng": -0.1375558,
+      "website": "https://quilon.co.uk/",
+      "booking_url": "https://www.sevenrooms.com/reservations/thequilon",
+      "price_band": "£££",
+      "group_notes": "Private dining page on the site. Newly renovated, with QBar for drinks.",
+      "why": "Michelin-starred Keralan cooking from the Malabar coast. Mostly seafood, so less of a meat feast.",
+      "nearby": [
+        "goring-bar",
+        "dukes-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://quilon.co.uk/",
+      "score": {
+        "food": 9,
+        "character": 7,
+        "group": 7,
+        "meat": 5,
+        "total": 7.5
+      },
+      "nearby_distances_m": {
+        "goring-bar": 566,
+        "dukes-bar": 758
+      }
+    },
+    {
+      "id": "kricket-soho",
+      "name": "Kricket Soho",
+      "category": "curry",
+      "highlight": false,
+      "area": "Soho",
+      "address": "12 Denman Street, London W1D 7HJ",
+      "lat": 51.5108012,
+      "lng": -0.1351471,
+      "website": "https://kricketrestaurants.com/",
+      "booking_url": "",
+      "price_band": "££",
+      "group_notes": "Book through the widget on the site. Groups and private spaces via kricketrestaurants.com/groups-events/.",
+      "why": "Small plates of modern Indian cooking with a strong cocktail bar, a few doors from The Devonshire.",
+      "nearby": [
+        "red-lion-st-james",
+        "french-house",
+        "bar-termini-soho",
+        "donovan-bar"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://kricketrestaurants.com/",
+      "score": {
+        "food": 8,
+        "character": 7,
+        "group": 7,
+        "meat": 7,
+        "total": 7.4
+      },
+      "nearby_distances_m": {
+        "red-lion-st-james": 286,
+        "french-house": 320,
+        "bar-termini-soho": 489,
+        "donovan-bar": 522
+      }
+    },
+    {
+      "id": "darjeeling-express",
+      "name": "Darjeeling Express",
+      "category": "curry",
+      "highlight": false,
+      "area": "Soho",
+      "address": "36-40 Rupert Street, London W1D 6DW",
+      "lat": 51.5112881,
+      "lng": -0.1327536,
+      "website": "https://www.darjeeling-express.com/",
+      "booking_url": "https://www.darjeeling-express.com/book-a-table",
+      "price_band": "££",
+      "group_notes": "Group enquiries to reservations@darjeeling-express.com. Sundays are kept for private events.",
+      "why": "Asma Khan's all-women kitchen, now on Rupert Street. Bengali and Mughlai cooking; the biryani is the event.",
+      "nearby": [
+        "french-house",
+        "dog-and-duck",
+        "bar-termini-soho",
+        "three-sheets-soho"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://www.darjeeling-express.com/",
+      "score": {
+        "food": 8,
+        "character": 7,
+        "group": 7,
+        "meat": 7,
+        "total": 7.4
+      },
+      "nearby_distances_m": {
+        "french-house": 177,
+        "dog-and-duck": 307,
+        "bar-termini-soho": 335,
+        "three-sheets-soho": 404
+      }
+    },
+    {
+      "id": "hoppers-soho",
+      "name": "Hoppers Soho",
+      "category": "curry",
+      "highlight": false,
+      "area": "Soho",
+      "address": "49 Frith Street, London W1D 4SG",
+      "lat": 51.5135833,
+      "lng": -0.1315974,
+      "website": "https://hoppersrestaurants.com/",
+      "booking_url": "https://www.sevenrooms.com/explore/hopperssoho/reservations/create/search/",
+      "price_band": "££",
+      "group_notes": "Has a semi-private vault, and you can hire the whole restaurant (hoppersrestaurants.com/events/).",
+      "why": "Sri Lankan and south Indian cooking: crisp hoppers, dosas, black pork kari and arrack.",
+      "nearby": [
+        "dog-and-duck",
+        "french-house",
+        "bar-termini-soho",
+        "three-sheets-soho"
+      ],
+      "status": "trading",
+      "verified_on": "2026-12-13",
+      "evidence_url": "https://hoppersrestaurants.com/",
+      "score": {
+        "food": 8,
+        "character": 7,
+        "group": 6,
+        "meat": 6,
+        "total": 7.05
+      },
+      "nearby_distances_m": {
+        "dog-and-duck": 53,
+        "french-house": 92,
+        "bar-termini-soho": 125,
+        "three-sheets-soho": 136
+      }
+    },
+    {
       "id": "ye-olde-mitre",
       "name": "Ye Olde Mitre",
       "category": "pub",

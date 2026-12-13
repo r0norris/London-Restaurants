@@ -67,6 +67,35 @@ Weights: food 40%, character 25%, group suitability 20%, meat 15%. Group suitabi
 
 Split: 18 chop/steak, 12 fine dining.
 
+## Curry mode (20)
+
+Twenty curry houses for the map's curry mode (the chilli switch in the header), checked on **2026-12-13** against each official site, the [Michelin Guide's best Indian restaurants in London](https://guide.michelin.com/gb/en/best-of/the-best-indian-restaurants-in-london) (updated 30 Nov 2026) and the [British Indian Good Food Guide 2026](https://www.timeout.com/london/news/british-indian-good-food-guide-2026-35-restaurants-112126). Same weights as above, but the fourth count is **tandoor & meat**. The taverns and bars were chosen for the chop houses, so curry houses with none within range show no 'nearby' list.
+
+| # | Curry house | Area | Food | Char. | Group | Tandoor | **Total** | Book |
+|---|---|---|---|---|---|---|---|---|
+| 1 | [Gymkhana](https://gymkhanalondon.com/) | Mayfair | 10 | 9 | 6 | 10 | **8.95** | ⚠️ phone/widget |
+| 2 | [Brigadiers](https://brigadierslondon.com/) | City | 8 | 9 | 10 | 10 | **8.95** | [book](https://www.sevenrooms.com/reservations/brigadiers) |
+| 3 | [Ambassadors Clubhouse](https://ambassadorsclubhouse.com/) | Mayfair | 9 | 9 | 8 | 9 | **8.8** | [book](https://www.sevenrooms.com/explore/ambassadorsclubhouse/reservations/create/search/?venues=trishna%2Cambassadorsclubhouse) |
+| 4 | [Amaya](https://www.amaya.biz/) | Belgravia | 9 | 8 | 8 | 10 | **8.7** | [book](https://www.amaya.biz/reservations/) |
+| 5 | [The Cinnamon Club](https://cinnamonclub.com/) | Westminster | 8 | 10 | 9 | 8 | **8.7** | [book](https://www.opentable.co.uk/restref/client/?rid=21598&restref=215989) |
+| 6 | [Jamavar](https://jamavarrestaurants.com/london/) | Mayfair | 9 | 9 | 8 | 8 | **8.65** | [book](https://www.opentable.co.uk/restref/client/?rid=110892&restref=110892&lang=en-GB) |
+| 7 | [Veeraswamy](https://www.veeraswamy.com/) | Regent Street | 8 | 10 | 8 | 8 | **8.5** | [book](https://www.veeraswamy.com/reservations/) |
+| 8 | [Tayyabs](https://tayyabs.co.uk/) | Whitechapel | 7 | 9 | 9 | 10 | **8.35** | [book](https://booking.resdiary.com/widget/Standard/Tayyabs/13658) |
+| 9 | [Chutney Mary](https://www.chutneymary.com/) | St James's | 8 | 9 | 8 | 8 | **8.25** | [book](https://www.chutneymary.com/reservations/) |
+| 10 | [Kanishka](https://kanishkarestaurant.co.uk/) | Mayfair | 8 | 7 | 9 | 8 | **7.95** | [book](https://www.sevenrooms.com/explore/kanishka/reservations/create/search/) |
+| 11 | [Oudh 1722](https://www.oudh1722.com/) | Borough | 8 | 8 | 7 | 9 | **7.95** | [book](https://www.sevenrooms.com/reservations/oudh1722) |
+| 12 | [Bombay Brasserie](https://bombayb.co.uk/) | South Kensington | 7 | 9 | 8 | 8 | **7.85** | ⚠️ phone/widget |
+| 13 | [Trishna](https://www.trishnalondon.com/) | Marylebone | 9 | 7 | 7 | 7 | **7.8** | [book](https://www.sevenrooms.com/explore/trishna/reservations/create/search?venues=ambassadorsclubhouse%2Ctrishna) |
+| 14 | [Tamarind](https://www.tamarindrestaurant.com/) | Mayfair | 8 | 7 | 8 | 8 | **7.75** | ⚠️ phone/widget |
+| 15 | [Dishoom Covent Garden](https://www.dishoom.com/covent-garden/) | Covent Garden | 7 | 8 | 8 | 8 | **7.6** | [book](https://www.dishoom.com/reservations/) |
+| 16 | [Benares](https://benaresrestaurant.com/) | Mayfair | 8 | 7 | 8 | 7 | **7.6** | [book](https://www.opentable.co.uk/restref/client/?restref=88120&lang=en-GB) |
+| 17 | [Quilon](https://quilon.co.uk/) | Westminster | 9 | 7 | 7 | 5 | **7.5** | [book](https://www.sevenrooms.com/reservations/thequilon) |
+| 18 | [Kricket Soho](https://kricketrestaurants.com/) | Soho | 8 | 7 | 7 | 7 | **7.4** | ⚠️ phone/widget |
+| 19 | [Darjeeling Express](https://www.darjeeling-express.com/) | Soho | 8 | 7 | 7 | 7 | **7.4** | [book](https://www.darjeeling-express.com/book-a-table) |
+| 20 | [Hoppers Soho](https://hoppersrestaurants.com/) | Soho | 8 | 7 | 6 | 6 | **7.05** | [book](https://www.sevenrooms.com/explore/hopperssoho/reservations/create/search/) |
+
+Curry-mode exclusions: **Tandoor Chop House** (closed Jan 2026, per Time Out); **Gunpowder** (its web domain now serves an unrelated casino site, so trading status can't be confirmed); **Lahore Kebab House** (official site returns an empty page and no 2026 evidence was found). **Veeraswamy** is still trading and listed by Michelin, but its lease is being contested in court by the Crown Estate.
+
 ## Trading status: every venue
 
 | Venue | Type | Status | Checked | Evidence | Nearby (m) |
@@ -101,6 +130,26 @@ Split: 18 chop/steak, 12 fine dining.
 | Scott's | Fine dining | trading | 2026-10-03 | [source](https://scotts-mayfair.com/) | The Audley 58, Connaught Bar 64, Donovan Bar 611 |
 | Arlington | Fine dining | trading | 2026-10-03 | [source](https://www.arlington.london/) | Red Lion 353, The Audley 848, Rivoli Bar 101, Dukes Bar 136 |
 | Sweetings | Fine dining | trading | 2026-10-03 | [source](https://www.cityam.com/a-love-letter-to-sweetings-the-citys-oldest-restaurant/) | Jamaica Wine House 504, Lamb Tavern 659, The Nickel Bar 239 |
+| Gymkhana | Curry house | trading | 2026-12-13 | [source](https://guide.michelin.com/gb/en/greater-london/london/restaurant/gymkhana) | Red Lion 353, The Audley 717, Donovan Bar 81, Rivoli Bar 143 |
+| Brigadiers | Curry house | trading | 2026-12-13 | [source](https://brigadierslondon.com/) | Jamaica Wine House 434, Lamb Tavern 589, The Nickel Bar 172 |
+| Ambassadors Clubhouse | Curry house | trading | 2026-12-13 | [source](https://guide.michelin.com/gb/en/best-of/the-best-indian-restaurants-in-london) | Red Lion 394, The French House 585, Donovan Bar 284, Rivoli Bar 456 |
+| Amaya | Curry house | trading | 2026-12-13 | [source](https://www.amaya.biz/) | Star Tavern 136, The Cocktail Bar at The Goring 838 |
+| The Cinnamon Club | Curry house | trading | 2026-12-13 | [source](https://cinnamonclub.com/) |  |
+| Jamavar | Curry house | trading | 2026-12-13 | [source](https://jamavarrestaurants.com/london/) | The Audley 243, Connaught Bar 127, Donovan Bar 453 |
+| Veeraswamy | Curry house | trading | 2026-12-13 | [source](https://guide.michelin.com/gb/en/best-of/the-best-indian-restaurants-in-london) | Red Lion 202, The French House 532, Donovan Bar 307, Rivoli Bar 386 |
+| Tayyabs | Curry house | trading | 2026-12-13 | [source](https://tayyabs.co.uk/) | Pride of Spitalfields 565 |
+| Chutney Mary | Curry house | trading | 2026-12-13 | [source](https://www.chutneymary.com/) | Red Lion 335, Dukes Bar 57, Rivoli Bar 252 |
+| Kanishka | Curry house | trading | 2026-12-13 | [source](https://kanishkarestaurant.co.uk/) | Red Lion 650, Dog & Duck 683, Donovan Bar 453, Rivoli Bar 662 |
+| Oudh 1722 | Curry house | trading | 2026-12-13 | [source](https://www.oudh1722.com/) |  |
+| Bombay Brasserie | Curry house | trading | 2026-12-13 | [source](https://www.timeout.com/london/news/british-indian-good-food-guide-2026-35-restaurants-112126) |  |
+| Trishna | Curry house | trading | 2026-12-13 | [source](https://www.trishnalondon.com/) |  |
+| Tamarind | Curry house | trading | 2026-12-13 | [source](https://www.tamarindrestaurant.com/) | The Audley 417, Red Lion 765, Connaught Bar 402, Rivoli Bar 403 |
+| Dishoom Covent Garden | Curry house | trading | 2026-12-13 | [source](https://www.dishoom.com/covent-garden/) | Lamb & Flag 113, The Salisbury 164, Bar Termini Soho 245, Three Sheets Soho 384 |
+| Benares | Curry house | trading | 2026-12-13 | [source](https://benaresrestaurant.com/) | The Audley 466, Red Lion 618, Donovan Bar 212, Connaught Bar 364 |
+| Quilon | Curry house | trading | 2026-12-13 | [source](https://quilon.co.uk/) | The Cocktail Bar at The Goring 566, Dukes Bar 758 |
+| Kricket Soho | Curry house | trading | 2026-12-13 | [source](https://kricketrestaurants.com/) | Red Lion 286, The French House 320, Bar Termini Soho 489, Donovan Bar 522 |
+| Darjeeling Express | Curry house | trading | 2026-12-13 | [source](https://www.darjeeling-express.com/) | The French House 177, Dog & Duck 307, Bar Termini Soho 335, Three Sheets Soho 404 |
+| Hoppers Soho | Curry house | trading | 2026-12-13 | [source](https://hoppersrestaurants.com/) | Dog & Duck 53, The French House 92, Bar Termini Soho 125, Three Sheets Soho 136 |
 | American Bar at The Savoy | Cocktail bar | trading | 2026-10-03 | [source](https://www.thesavoylondon.com/restaurants-and-bars/american-bar) |  |
 | Bar Termini Soho | Cocktail bar | trading | 2026-10-03 | [source](https://bar-termini-soho.com/) |  |
 | Booking Office 1869 | Cocktail bar | trading | 2026-10-03 | [source](https://www.booking-office.co.uk/) |  |
@@ -139,6 +188,10 @@ Split: 18 chop/steak, 12 fine dining.
 - **The Guinea Grill**: no booking_url confirmed. Three private rooms: Gallery (10), Wine Room (14), Boardroom (20). Book by phone or email (020 7409 1728).
 - **Sweetings**: no booking_url confirmed. Lunch only, Mon-Fri 11:30-15:00. No reservations: arrive before noon. Not suitable for a booked group dinner.
 - **Boisdale of Belgravia**: no booking_url confirmed. Private dining rooms and published group menus. Book by phone (020 7730 6922) or reservations@boisdale.co.uk.
+- **Gymkhana**: no booking_url confirmed. Hard table to get: book weeks ahead via the website. Its site blocks scripted checks, so no booking link is stored.
+- **Bombay Brasserie**: no booking_url confirmed. No online booking link found. Book by phone. Big conservatory, so groups are easy.
+- **Tamarind**: no booking_url confirmed. Book through the on-page widget. Special menu for 8 or more, private dining up to 50.
+- **Kricket Soho**: no booking_url confirmed. Book through the widget on the site. Groups and private spaces via kricketrestaurants.com/groups-events/.
 - **Cittie of Yorke**: no website confirmed. See the CAMRA evidence link.
 - **Ye Olde Cheshire Cheese**: no website confirmed. See the CAMRA evidence link.
 - **The Salisbury**: no website confirmed. See the CAMRA evidence link.
@@ -191,7 +244,7 @@ Photos are freely licensed images from Wikimedia Commons, hotlinked from upload.
 | Ye Olde Cheshire Cheese | [Ye Olde Cheshire Cheese](https://commons.wikimedia.org/wiki/File:Yeoldcheshirecheese.jpg) | Banjobacon at English Wikipedia | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
 | Ye Olde Mitre | [Ye Olde Mitre](https://commons.wikimedia.org/wiki/File:Ye_Olde_Mitre_Tavern_-_geograph.org.uk_-_763877.jpg) | Row17 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 
-23 venues have no photo, because no freely licensed image of the venue itself could be confirmed.
+43 venues have no photo, because no freely licensed image of the venue itself could be confirmed.
 
 ## Caveats
 

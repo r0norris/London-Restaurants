@@ -140,6 +140,96 @@ R = [
   "https://www.boisdale.co.uk/restaurant/belgravia",(7,9,8,9)),
 ]
 
+# ---- curry mode: London's 20 best curry houses ----
+# Same tuple shape as R. Checked on CURRY_TODAY against each official site, plus the Michelin Guide
+# "Best Indian restaurants in London" (updated 30 Nov 2026) and the British Indian Good Food Guide 2026 (Time Out, 21 Nov 2026).
+# The fourth sub-score is "tandoor & meat" for these, in place of "meat".
+CURRY_TODAY = "2026-12-13"
+MICHELIN_INDIAN = "https://guide.michelin.com/gb/en/best-of/the-best-indian-restaurants-in-london"
+BIGFG_2026 = "https://www.timeout.com/london/news/british-indian-good-food-guide-2026-35-restaurants-112126"
+C = [
+ ("gymkhana","Gymkhana","curry","Mayfair","42 Albemarle Street, London W1S 4JH",51.5084811,-0.1414863,
+  "https://gymkhanalondon.com/","","££££",
+  "Hard table to get: book weeks ahead via the website. Its site blocks scripted checks, so no booking link is stored.","London's only two-Michelin-star Indian: a colonial members'-club room, tandoori masala lamb chops and kid goat methi keema.",
+  "https://guide.michelin.com/gb/en/greater-london/london/restaurant/gymkhana",(10,9,6,10)),
+ ("brigadiers","Brigadiers","curry","City","1-5 Bloomberg Arcade, London EC4N 8AR",51.5126188,-0.091782,
+  "https://brigadierslondon.com/","https://www.sevenrooms.com/reservations/brigadiers","£££",
+  "Built for groups: Kukri Room (10), Bidi Room (18), Pot Luck, Pool and Tap Rooms (25 each). Pre-order the 'Beast Feast' 48 hours ahead for 6+.","Army-mess-style Indian barbecue with tandoors, charcoal grills, beer and live sport. The lads' curry house.",
+  "https://brigadierslondon.com/",(8,9,10,10)),
+ ("ambassadors-clubhouse","Ambassadors Clubhouse","curry","Mayfair","25 Heddon Street, London W1B 4BH",51.5111738,-0.1398138,
+  "https://ambassadorsclubhouse.com/","https://www.sevenrooms.com/explore/ambassadorsclubhouse/reservations/create/search/?venues=trishna%2Cambassadorsclubhouse","££££",
+  "Private and group dining enquiries via ambassadorsclubhouse.com/london/private-dining/.","JKS's Punjabi 'party mansion', and the newest Michelin star among London's Indian restaurants. Big flavours, big feasts.",
+  MICHELIN_INDIAN,(9,9,8,9)),
+ ("amaya","Amaya","curry","Belgravia","Halkin Arcade, Belgravia, London SW1X 8JT",51.4992533,-0.1573597,
+  "https://www.amaya.biz/","https://www.amaya.biz/reservations/","££££",
+  "Private room for 14 and a long table for 12. Online booking up to 8; £60 a head minimum at dinner. Bigger parties via the enquiry form.","Michelin-starred open-kitchen grill: tandoor, tawa and sigri, and famous smoked chilli lamb chops.",
+  "https://www.amaya.biz/",(9,8,8,10)),
+ ("cinnamon-club","The Cinnamon Club","curry","Westminster","The Old Westminster Library, 30-32 Great Smith Street, London SW1P 3BU",51.4975224,-0.129607,
+  "https://cinnamonclub.com/","https://www.opentable.co.uk/restref/client/?rid=21598&restref=215989","£££",
+  "Private events team (cinnamonclub.com/private-events/). Enquiry form on the home page.","Grand Indian dining in the old Westminster Library, a British Indian Good Food Guide 'London Icon' and a favourite of MPs.",
+  "https://cinnamonclub.com/",(8,10,9,8)),
+ ("jamavar","Jamavar","curry","Mayfair","8 Mount Street, London W1K 3NF",51.5103532,-0.1483991,
+  "https://jamavarrestaurants.com/london/","https://www.opentable.co.uk/restref/client/?rid=110892&restref=110892&lang=en-GB","££££",
+  "Game Room seats 38 and Sapphire Room 8.","Michelin-starred Mayfair room modelled on Delhi's Viceroy's House. Adraki lamb chops from the tandoor.",
+  "https://jamavarrestaurants.com/london/",(9,9,8,8)),
+ ("veeraswamy","Veeraswamy","curry","Regent Street","Mezzanine Floor, Victory House, 99 Regent Street, London W1B 4RS",51.5098955,-0.1379192,
+  "https://www.veeraswamy.com/","https://www.veeraswamy.com/reservations/","£££",
+  "Regency, Verandah and Paisley rooms. Online booking up to 8; £60 a head minimum at dinner. Its lease is being fought over in court, so check it's still there before booking.","Britain's oldest Indian restaurant (1926) and Michelin-starred. Try the shahi patalia raan.",
+  MICHELIN_INDIAN,(8,10,8,8)),
+ ("tayyabs","Tayyabs","curry","Whitechapel","83-89 Fieldgate Street, London E1 1JU",51.5172654,-0.0634614,
+  "https://tayyabs.co.uk/","https://booking.resdiary.com/widget/Standard/Tayyabs/13658","£",
+  "Seats 600 across four buildings, so groups are easy. Book anyway at weekends. Bring your own beer.","Punjabi canteen since 1972, famous for sizzling lamb chops. Loud, cheap and brilliant.",
+  "https://tayyabs.co.uk/",(7,9,9,10)),
+ ("chutney-mary","Chutney Mary","curry","St James's","73 St James's Street, London SW1A 1PH",51.5056905,-0.138682,
+  "https://www.chutneymary.com/","https://www.chutneymary.com/reservations/","££££",
+  "Two private dining rooms. Online booking up to 8; £60 a head minimum at dinner. Bigger parties via the enquiry form.","Glamorous St James's dining room with the Pukka Bar for a pre-dinner drink. Scallops in Mangalorean sauce.",
+  "https://www.chutneymary.com/",(8,9,8,8)),
+ ("kanishka","Kanishka","curry","Mayfair","17-19 Maddox Street, London W1S 2QH",51.5131451,-0.1417457,
+  "https://kanishkarestaurant.co.uk/","https://www.sevenrooms.com/explore/kanishka/reservations/create/search/","£££",
+  "Private dining rooms for 8 to 100 (events brochure on the site). Closed Sundays.","Atul Kochhar's take on India's north-east and Anglo-Indian classics. The chicken tikka pie is the order.",
+  "https://kanishkarestaurant.co.uk/",(8,7,9,8)),
+ ("oudh-1722","Oudh 1722","curry","Borough","66 Union Street, London SE1 1TD",51.5041334,-0.0950403,
+  "https://www.oudh1722.com/","https://www.sevenrooms.com/reservations/oudh1722","£££",
+  "First-floor dining rooms and Bar 1722 upstairs. Ask about group menus.","Aktar Islam's Awadhi kitchen: slow dum-cooked biryanis and Lucknowi kebabs.",
+  "https://www.oudh1722.com/",(8,8,7,9)),
+ ("bombay-brasserie","Bombay Brasserie","curry","South Kensington","Courtfield Road, London SW7 4QH",51.4939392,-0.1828772,
+  "https://bombayb.co.uk/","","£££",
+  "No online booking link found. Book by phone. Big conservatory, so groups are easy.","Grand old-school Raj dining room, open since 1982, with the famous conservatory. In the British Indian Good Food Guide 2026.",
+  BIGFG_2026,(7,9,8,8)),
+ ("trishna","Trishna","curry","Marylebone","15-17 Blandford Street, London W1U 3DG",51.5183432,-0.1530705,
+  "https://www.trishnalondon.com/","https://www.sevenrooms.com/explore/trishna/reservations/create/search?venues=ambassadorsclubhouse%2Ctrishna","£££",
+  "The Koliwada Room seats up to 12 privately.","Michelin-starred coastal Indian cooking from the JKS family. Dorset brown crab and the aloo tokri chaat.",
+  "https://www.trishnalondon.com/",(9,7,7,7)),
+ ("tamarind-mayfair","Tamarind","curry","Mayfair","20 Queen Street, London W1J 5PR",51.5070638,-0.1472482,
+  "https://www.tamarindrestaurant.com/","","££££",
+  "Book through the on-page widget. Special menu for 8 or more, private dining up to 50.","The first Indian restaurant in London to win a Michelin star, with the tandoor at the heart of the kitchen.",
+  "https://www.tamarindrestaurant.com/",(8,7,8,8)),
+ ("dishoom-covent-garden","Dishoom Covent Garden","curry","Covent Garden","12 Upper St Martin's Lane, London WC2H 9FB",51.5124271,-0.126856,
+  "https://www.dishoom.com/covent-garden/","https://www.dishoom.com/reservations/","££",
+  "Books up to 16 online, up to four months ahead. Larger parties via the group-feasts enquiry.","The Bombay café everyone loves: house black daal, chai, and a bar that serves you while you queue.",
+  "https://www.dishoom.com/covent-garden/",(7,8,8,8)),
+ ("benares","Benares","curry","Mayfair","12a Berkeley Square, London W1J 6BS",51.5098766,-0.1449672,
+  "https://benaresrestaurant.com/","https://www.opentable.co.uk/restref/client/?restref=88120&lang=en-GB","££££",
+  "Terms apply for groups of 9 or more. Private dining page on the site.","Michelin-starred Berkeley Square dining room: British produce, Indian technique.",
+  "https://benaresrestaurant.com/",(8,7,8,7)),
+ ("quilon","Quilon","curry","Westminster","41 Buckingham Gate, London SW1E 6AF",51.4987428,-0.1375558,
+  "https://quilon.co.uk/","https://www.sevenrooms.com/reservations/thequilon","£££",
+  "Private dining page on the site. Newly renovated, with QBar for drinks.","Michelin-starred Keralan cooking from the Malabar coast. Mostly seafood, so less of a meat feast.",
+  "https://quilon.co.uk/",(9,7,7,5)),
+ ("kricket-soho","Kricket Soho","curry","Soho","12 Denman Street, London W1D 7HJ",51.5108012,-0.1351471,
+  "https://kricketrestaurants.com/","","££",
+  "Book through the widget on the site. Groups and private spaces via kricketrestaurants.com/groups-events/.","Small plates of modern Indian cooking with a strong cocktail bar, a few doors from The Devonshire.",
+  "https://kricketrestaurants.com/",(8,7,7,7)),
+ ("darjeeling-express","Darjeeling Express","curry","Soho","36-40 Rupert Street, London W1D 6DW",51.5112881,-0.1327536,
+  "https://www.darjeeling-express.com/","https://www.darjeeling-express.com/book-a-table","££",
+  "Group enquiries to reservations@darjeeling-express.com. Sundays are kept for private events.","Asma Khan's all-women kitchen, now on Rupert Street. Bengali and Mughlai cooking; the biryani is the event.",
+  "https://www.darjeeling-express.com/",(8,7,7,7)),
+ ("hoppers-soho","Hoppers Soho","curry","Soho","49 Frith Street, London W1D 4SG",51.5135833,-0.1315974,
+  "https://hoppersrestaurants.com/","https://www.sevenrooms.com/explore/hopperssoho/reservations/create/search/","££",
+  "Has a semi-private vault, and you can hire the whole restaurant (hoppersrestaurants.com/events/).","Sri Lankan and south Indian cooking: crisp hoppers, dosas, black pork kari and arrack.",
+  "https://hoppersrestaurants.com/",(8,7,6,6)),
+]
+
 # Pubs: id, name, area, address, lat, lng (CAMRA), website, highlight, why, evidence (CAMRA)
 P = [
  ("ye-olde-mitre","Ye Olde Mitre","Hatton Garden","1 Ely Court, Ely Place, London EC1N 6SJ",51.518440199467,-0.107387347221,"https://www.yeoldemitreholborn.co.uk/",True,
@@ -242,6 +332,11 @@ for (i, n, cat, area, addr, lat, lng, web, book, price, gn, why, ev, s) in R:
         lat=lat, lng=lng, website=web, booking_url=book, price_band=price, group_notes=gn,
         why=why, nearby=[], status="trading", verified_on=TODAY, evidence_url=ev,
         score=dict(food=s[0], character=s[1], group=s[2], meat=s[3], total=score(s))))
+for (i, n, cat, area, addr, lat, lng, web, book, price, gn, why, ev, s) in C:
+    venues.append(dict(id=i, name=n, category=cat, highlight=score(s) >= 8.5, area=area, address=addr,
+        lat=lat, lng=lng, website=web, booking_url=book, price_band=price, group_notes=gn,
+        why=why, nearby=[], status="trading", verified_on=CURRY_TODAY, evidence_url=ev,
+        score=dict(food=s[0], character=s[1], group=s[2], meat=s[3], total=score(s))))
 for (i, n, area, addr, lat, lng, web, hl, why, ev) in P:
     venues.append(dict(id=i, name=n, category="pub", highlight=hl, area=area, address=addr, lat=lat, lng=lng,
         website=web, booking_url="", price_band="", group_notes="", why=why, nearby=[], status="trading",
@@ -259,13 +354,19 @@ for v in venues:
 
 by = {v["id"]: v for v in venues}
 problems = []
+notes = []
 for v in venues:
-    if v["category"] not in ("chop", "fine_dining"):
+    if v["category"] not in ("chop", "fine_dining", "curry"):
         continue
     here = (v["lat"], v["lng"])
     for cat, k in (("pub", 2), ("cocktail_bar", 2)):
         cands = sorted((hav(here, (o["lat"], o["lng"])), o["id"]) for o in venues if o["category"] == cat)
         pick = [oid for d, oid in cands if d <= NEARBY_M][:k]
+        if not pick and v["category"] == "curry":
+            # The taverns and bars were chosen for the chop houses, so some curry houses (Whitechapel,
+            # South Kensington) have none in range. Show nothing rather than send the party on a trek.
+            notes.append(f"{v['id']}: no {cat} within {NEARBY_M} m (nearest {cands[0][1]} at {int(cands[0][0])} m)")
+            continue
         if not pick:
             d, oid = cands[0]
             problems.append(f"{v['id']}: no {cat} within {NEARBY_M} m (nearest {oid} at {int(d)} m)")
@@ -274,16 +375,20 @@ for v in venues:
     v["nearby_distances_m"] = {oid: int(hav(here, (by[oid]["lat"], by[oid]["lng"]))) for oid in v["nearby"]}
 
 restaurants = [v for v in venues if v["category"] in ("chop", "fine_dining")]
+curries = [v for v in venues if v["category"] == "curry"]
 assert len(restaurants) == 30, len(restaurants)
+assert len(curries) == 20, len(curries)
 assert len({v["id"] for v in venues}) == len(venues)
 out = dict(generated_on=TODAY, nearby_radius_m=NEARBY_M,
            secondary_check=dict(source="Hot Dinners closures tracker (2025-2026)", url=HD_CLOSURES, checked_on=TODAY,
                                 result="None of the listed venues appear as closed."),
            venues=venues)
 (ROOT/"data"/"venues.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
-print(f"{len(restaurants)} restaurants, {sum(v['category']=='pub' for v in venues)} pubs, "
+print(f"{len(restaurants)} restaurants, {len(curries)} curry houses, {sum(v['category']=='pub' for v in venues)} pubs, "
       f"{sum(v['category']=='cocktail_bar' for v in venues)} bars")
 for p in problems:
     print("WARN", p)
-for v in sorted(restaurants, key=lambda v: -v["score"]["total"]):
+for n in notes:
+    print("note", n)
+for v in sorted(restaurants + curries, key=lambda v: -v["score"]["total"]):
     print(f"{v['score']['total']:5.2f}  {v['category']:11} {v['name']:28} -> {', '.join(f'{k} {d}m' for k, d in v['nearby_distances_m'].items())}")

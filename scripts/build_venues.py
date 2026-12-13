@@ -154,7 +154,7 @@ C = [
   "https://guide.michelin.com/gb/en/greater-london/london/restaurant/gymkhana",(10,9,6,10)),
  ("brigadiers","Brigadiers","curry","City","1-5 Bloomberg Arcade, London EC4N 8AR",51.5126188,-0.091782,
   "https://brigadierslondon.com/","https://www.sevenrooms.com/reservations/brigadiers","£££",
-  "Built for groups: Kukri Room (10), Bidi Room (18), Pot Luck, Pool and Tap Rooms (25 each). Pre-order the 'Beast Feast' 48 hours ahead for 6+.","Army-mess-style Indian barbecue with tandoors, charcoal grills, beer and live sport. The lads' curry house.",
+  "Built for groups: Kukri Room (10), Bidi Room (18), Pot Luck, Pool and Tap Rooms (25 each). Pre-order the 'Beast Feast' 48 hours ahead for 6+.","Army-mess-style Indian barbecue with tandoors, charcoal grills, beer and live sport. The natural choice for a big table.",
   "https://brigadierslondon.com/",(8,9,10,10)),
  ("ambassadors-clubhouse","Ambassadors Clubhouse","curry","Mayfair","25 Heddon Street, London W1B 4BH",51.5111738,-0.1398138,
   "https://ambassadorsclubhouse.com/","https://www.sevenrooms.com/explore/ambassadorsclubhouse/reservations/create/search/?venues=trishna%2Cambassadorsclubhouse","££££",

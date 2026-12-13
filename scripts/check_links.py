@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128 Safari/537.36"
 # Wikimedia asks scripts to identify themselves and throttles browser-like UAs
-WIKI_UA = "LondonLadsDinnerMap/1.0 (https://github.com/r0norris/London-Restaurants)"
+WIKI_UA = "GentlemensSupperClub/1.0 (https://github.com/r0norris/London-Restaurants)"
 BOT_WALLED = ("opentable.", "sevenrooms.com", "rosewoodhotels.com", "nicholsonspubs.co.uk", "designmynight.com", "capricebookings.com", "gymkhanalondon.com", "resdiary.com")
 
 def check(url):

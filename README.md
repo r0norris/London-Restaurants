@@ -24,6 +24,7 @@ An interactive map of 30 London chop houses and traditional fine-dining rooms, e
 - **List view:** a sortable table of the 30 restaurants for planning without the map.
 - **Charter:** the third toggle sets out why the selection rules are what they are (scoring weights, tavern and bar criteria, the ten-minute walk, the verification rules, and who was struck off). Its counts and date are filled in from the data.
 - **Landmarks:** St Paul's, Smithfield, Leadenhall and others are lettered on the map from zoom 14 for orientation. Their coordinates (from OSM Nominatim) are in the `LANDMARKS` constant in `index.html`.
+- **Curry mode:** the faint 🌶️ next to the view buttons swaps the 30 restaurants for 20 London curry houses (green pins, plus a £ price chip). Taverns and bars stay. The curry records live in the `C` list in `scripts/build_venues.py`, where the fourth score means tandoor & meat. `index.html#curry` opens straight into it.
 - **Deep links:** `index.html#rules` opens that venue directly, which is handy for sharing in the group chat. `#charter` opens the Charter.
 
 ## Refreshing the data
